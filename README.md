@@ -1,6 +1,10 @@
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=00FF88&height=120&section=header&text=Stake%20Pro%20Panel&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Stake Pro Panel" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Stake+Mines+Panel;Stake+Mines+Bot;Stake+Mines+Predictor+Truth;GET+NOW+on+Telegram" alt="Stake Mines Panel typing animation" /></p>
+
 # Stake Mines Panel — Real-Time Analytics, Telegram Sync and Risk Dashboard (18+)
 
-[![GET NOW](https://img.shields.io/badge/GET%20NOW-Stake%20Pro%20Panel-brightgreen?style=for-the-badge)](https://pro.stakebotx.com) [![GET PANEL](https://img.shields.io/badge/GET%20PANEL-Telegram%20Bot-blue?style=for-the-badge)](https://t.me/CipherDesk_bot)
+[![GET NOW on Telegram](https://img.shields.io/badge/GET%20NOW%20on%20Telegram-CipherDesk%20Bot-brightgreen?style=for-the-badge)](https://t.me/CipherDesk_bot) [![GET PANEL](https://img.shields.io/badge/GET%20PANEL-Telegram%20Bot-blue?style=for-the-badge)](https://t.me/CipherDesk_bot) [![GET NOW](https://img.shields.io/badge/GET%20NOW-Stake%20Pro%20Panel-brightgreen?style=for-the-badge)](https://pro.stakebotx.com)
 
 The **Stake Mines Panel** is a real-time analytics and risk dashboard for players who want a clearer view of their Stake Mines sessions. It brings session tracking, balance and cashout history, Telegram sync and risk controls together in one place, so you can review what you actually did instead of relying on memory or guesswork. This repository is the public guide to the panel: what it does, how to use it sensibly, and — just as importantly — what no panel, bot or predictor can ever do.
 
